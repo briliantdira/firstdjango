@@ -1,0 +1,37 @@
+{% load static %} <!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+    <meta charset="UTF-8">
+    <title>Django WEB - Brilianti</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <strong style="font-size: 28px;">Django Web</strong>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/kontak/">Kontak</a></li>
+                <li><a href="/biodata/">Biodata</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <h1>Hallow Selamat Datang !</h1>
+    
+    <div class="search-wrapper">
+        <div class="search-box">
+            <img src="{% static 'images/search-icon.svg' %}" alt="Pencarian" class="search-icon">
+            <input type="text" placeholder="Search..." class="search-input">
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

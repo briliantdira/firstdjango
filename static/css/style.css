@@ -1,0 +1,113 @@
+/* Menentukan font dan warna background seluruh halaman */
+body {
+    background-color: #800000; /* Warna Maroon */
+    color: #fdf5e6; /* Warna putih gading agar nyaman dibaca di atas maroon */
+    font-family: "Monotype Corsiva", "Apple Chancery", cursive;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Mengatur navigasi agar menu ke kanan */
+header nav {
+    display: flex;
+    justify-content: space-between; /* Judul di kiri, menu di kanan */
+    align-items: center;
+    padding: 10px 5%;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+}
+
+.nav-menu li a {
+    color: #fdf5e6;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.nav-menu li a:hover {
+    text-decoration: underline;
+}
+
+/* Mengatur teks selamat datang menjadi center */
+main {
+    text-align: center;
+    margin-top: 100px;
+}
+
+main h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 1.5rem;
+    opacity: 0.9;
+}
+
+/* Container utama untuk memposisikan box di tengah */
+.search-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Box pembungkus agar ikon bisa nempel di dalam */
+.search-box {
+    position: relative; /* Kunci agar ikon bisa diatur posisinya di dalam box */
+    display: flex;
+    align-items: center;
+}
+
+/* Mengatur ikon di dalam box sebelah kiri */
+.search-icon {
+    position: absolute;
+    left: 15px; /* Jarak ikon dari tepi kiri kotak */
+    color: #fdf5e6;
+    opacity: 0.5;
+    width: 18px;
+    height: 18px;
+    pointer-events: none; /* Agar ikon tidak menghalangi klik pada input */
+}
+
+/* Mengatur input agar teksnya tidak menabrak ikon */
+.search-input {
+    background-color: transparent;
+    border: 1px solid rgba(253, 245, 230, 0.3);
+    border-radius: 25px;
+    color: #fdf5e6;
+    padding: 12px 20px 12px 45px; /* Padding kiri dilebihkan (45px) untuk tempat ikon */
+    font-size: 1rem;
+    font-family: "Monotype Corsiva", cursive;
+    width: 250px;
+    outline: none;
+    transition: all 0.4s ease;
+}
+
+.search-input::placeholder {
+    color: rgba(253, 245, 230, 0.4);
+    font-style: italic;
+}
+
+/* Efek saat kotak diklik */
+.search-input:focus {
+    border: 1px solid rgba(253, 245, 230, 0.7);
+    width: 300px;
+    background-color: rgba(253, 245, 230, 0.05); /* Sedikit highlight transparan */
+}
+
+/* Gaya khusus untuk teks samar "Search..." (Placeholder) */
+.search-input::placeholder {
+    color: rgba(253, 245, 230, 0.5); /* Warna gading yang sangat samar */
+    font-style: italic; /* Membuat teks samar menjadi miring */
+    opacity: 1; /* Dibutuhkan agar opacity warna di atas bekerja di beberapa browser */
+}
+
+/* Gaya saat kotak pencarian diklik (Focus) */
+.search-input:focus {
+    border: 1px solid rgba(253, 245, 230, 0.8); /* Garis menjadi lebih nyata */
+    width: 350px; /* Sedikit membesar saat diklik */
+}
